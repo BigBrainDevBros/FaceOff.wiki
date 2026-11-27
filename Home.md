@@ -13,3 +13,5 @@ Start on Range to practise short and long sightlines. Use the same map when comp
 One player hosts a room and shares its five-character code. Both players should open the same build. If joining fails, use the network diagnostics or manual invite and answer codes. For a match discrepancy, record what each player saw and the round it occurred in.
 
 [Controls And Arena List](https://github.com/BigBrainDevBros/FaceOff/blob/main/readme.md) · [Contributor Guide](https://github.com/BigBrainDevBros/FaceOff/blob/main/contributing.md)
+
+[Getting Started](https://github.com/BigBrainDevBros/FaceOff/wiki/getting-started) · [Bot Difficulty And Collision Reports](https://github.com/BigBrainDevBros/FaceOff/wiki/bot-ai-and-ballistics)
