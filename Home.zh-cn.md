@@ -15,3 +15,5 @@
 [操作与地图列表](https://github.com/BigBrainDevBros/FaceOff/blob/main/readme.zh-cn.md) · [贡献指南](https://github.com/BigBrainDevBros/FaceOff/blob/main/contributing.zh-cn.md)
 
 [入门指南](https://github.com/BigBrainDevBros/FaceOff/wiki/getting-started.zh-cn) · [电脑难度与碰撞反馈](https://github.com/BigBrainDevBros/FaceOff/wiki/bot-ai-and-ballistics.zh-cn)
+
+[操作与地图](https://github.com/BigBrainDevBros/FaceOff/wiki/Controls-And-Maps.zh-cn) · [版本记录](https://github.com/BigBrainDevBros/FaceOff/blob/main/changelog.md)

@@ -15,3 +15,5 @@ One player hosts a room and shares its five-character code. Both players should 
 [Controls And Arena List](https://github.com/BigBrainDevBros/FaceOff/blob/main/readme.md) · [Contributor Guide](https://github.com/BigBrainDevBros/FaceOff/blob/main/contributing.md)
 
 [Getting Started](https://github.com/BigBrainDevBros/FaceOff/wiki/getting-started) · [Bot Difficulty And Collision Reports](https://github.com/BigBrainDevBros/FaceOff/wiki/bot-ai-and-ballistics)
+
+[Controls And Maps](https://github.com/BigBrainDevBros/FaceOff/wiki/Controls-And-Maps) · [Release History](https://github.com/BigBrainDevBros/FaceOff/blob/main/changelog.md)
